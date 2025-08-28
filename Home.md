@@ -1,1 +1,1 @@
-Welcome to the adiary-extends wiki!
+[改造点](改造点)
